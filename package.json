@@ -1,0 +1,16 @@
+{
+  "name": "pruebas-api",
+  "version": "1.0.0",
+  "description": "Automatización de Pruebas de API con Playwright + Screenplay",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "typescript": "^5.0.0"
+  }
+}

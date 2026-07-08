@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@actors/*": ["src/actors/*"],
+      "@endpoints/*": ["src/endpoints/*"],
+      "@interactions/*": ["src/interactions/*"],
+      "@tasks/*": ["src/tasks/*"],
+      "@questions/*": ["src/questions/*"]
+    }
+  },
+  "include": ["src/**/*", "tests/**/*"]
+}
